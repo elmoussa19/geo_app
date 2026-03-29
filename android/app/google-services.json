@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250046839793",
+    "project_id": "geo-app-fa19b",
+    "storage_bucket": "geo-app-fa19b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250046839793:android:e2b2aeee4829a4a2d52250",
+        "android_client_info": {
+          "package_name": "com.example.geolocalisation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrkRasAiat96Lv83ViTrl5oKyN1duWa68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
